@@ -3,7 +3,7 @@
 <body><header class="top"><a class="brand" href="."><span class="mark">C</span><span>合约交互台<small>Contract Console</small></span></a><div id="walletState" class="wallet-state">未连接钱包</div></header>
 <main><section class="intro"><p class="eyebrow">自托管 · 浏览器直连钱包</p><h1>与合约直接交互</h1><p>导入 ABI JSON，读取合约或在钱包中发起调用。页面不收集私钥，也不托管交易。</p></section>
 <section class="card setup"><div class="section-heading"><div><span class="step">01</span><h2>网络与合约</h2></div><button id="connect" class="button secondary">连接钱包</button></div>
-<div class="grid two"><label>Chain ID<input id="chainId" type="number" min="1" value="56" inputmode="numeric"></label><label>只读 RPC（可选）<input id="rpcUrl" type="url" placeholder="https://…"></label></div>
+<div class="grid two"><label>Chain ID<input id="chainId" type="number" min="1" value="56" inputmode="numeric"></label></div>
 <label>合约地址<input id="address" type="text" spellcheck="false" placeholder="0x…"></label>
 <div class="abi-row"><label class="file-label">选择 ABI JSON 文件<input id="abiFile" type="file" accept=".json,application/json"><span id="fileName">点击选择文件</span></label><span class="or">或粘贴 ABI JSON</span></div>
 <label>ABI JSON<textarea id="abiText" rows="6" spellcheck="false" placeholder='粘贴 ABI 数组，或 Hardhat/Foundry artifact JSON（需含 abi 字段）'></textarea></label><div class="actions"><button id="loadAbi" class="button primary">解析 ABI</button><span id="abiStatus" class="muted">尚未载入 ABI</span></div></section>
